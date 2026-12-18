@@ -1,0 +1,37 @@
+{
+  "title": "Please Be Patient",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Please Be Patient.mp4",
+  "segmentTime": 4,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "Please Be Patient.Indonesian.srt",
+      "cues": 1305,
+      "default": true
+    },
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "Please Be Patient.Indonesian [Original] (forced).srt",
+      "cues": 44,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Please Be Patient.English.srt",
+      "cues": 1250,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T12:10:06Z"
+}
